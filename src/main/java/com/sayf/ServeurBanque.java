@@ -8,14 +8,11 @@ public class ServeurBanque {
     public static void main(String[] args) {
         try {
             Banque banque = new BanqueImpl(1000.0);
-            
             Registry registry = LocateRegistry.createRegistry(1099);
-            
             Naming.rebind("rmi://localhost:1099/banqueService", banque);
-            
-            System.out.println("Serveur Banque prêt...");
+            System.out.println("Serveur pret...");
         } catch (Exception e) {
-            System.err.println("Erreur du serveur : " + e.toString());
+            System.err.println("Erreur serveur : " + e.toString());
             e.printStackTrace();
         }
     }

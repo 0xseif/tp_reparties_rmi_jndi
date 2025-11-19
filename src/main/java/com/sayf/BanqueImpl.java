@@ -12,7 +12,7 @@ public class BanqueImpl extends UnicastRemoteObject implements Banque {
     }
 
     @Override
-    public synchronized double consulterSolde() throws RemoteException {
+    public double consulterSolde() throws RemoteException {
         return solde;
     }
 
